@@ -48,6 +48,14 @@ const PROCEDIMENTOS = [
   },
 ];
 
+/* =========================================================
+   DEPOIMENTOS — edite aqui!
+   texto = a mensagem da paciente · nome = como ela quer aparecer
+   Enquanto a lista estiver vazia, a seção fica escondida no site.
+   ========================================================= */
+const DEPOIMENTOS = [
+];
+
 /* ========================================================= */
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -347,8 +355,29 @@ const counterObs = new IntersectionObserver((entries) => {
 }, { threshold: 0.6 });
 $$("[data-count]").forEach((el) => counterObs.observe(el));
 
+/* ---------- depoimentos ---------- */
+(() => {
+  const list = $("#depoList");
+  if (!list || !DEPOIMENTOS.length) return;
+  $("#depoimentos").hidden = false;
+  $$("[data-depo-link]").forEach((a) => (a.hidden = false));
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  DEPOIMENTOS.forEach((d) => {
+    const nome = String(d.nome || "").trim();
+    const card = document.createElement("figure");
+    card.className = "depo-card";
+    card.innerHTML = `
+      <blockquote>${esc(d.texto).replace(/\n/g, "<br />")}</blockquote>
+      <figcaption>
+        <span class="depo-avatar" aria-hidden="true">${esc(nome.charAt(0).toUpperCase())}</span>
+        <span><strong>${esc(nome)}</strong><small>pelo WhatsApp <span class="depo-check" aria-hidden="true">✓✓</span></small></span>
+      </figcaption>`;
+    list.appendChild(card);
+  });
+})();
+
 /* ---------- revelar ao rolar ---------- */
-$$(".title, .chapter, .plan, .contato-title, .contato-grid > div, .procs-intro, .stat").forEach((el) => el.classList.add("reveal"));
+$$(".title, .chapter, .plan, .contato-title, .contato-grid > div, .procs-intro, .stat, .depo-card").forEach((el) => el.classList.add("reveal"));
 const revealObs = new IntersectionObserver((entries) => {
   entries.forEach((en) => {
     if (en.isIntersecting) { en.target.classList.add("in"); revealObs.unobserve(en.target); }

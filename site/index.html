@@ -46,7 +46,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Manrope:wght@400;500;600;700&family=Herr+Von+Muellerhoff&family=Pinyon+Script&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/yhasmin.webp" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=19" />
+  <link rel="stylesheet" href="styles.css?v=20" />
 </head>
 <body class="theme-dark">
   <!-- tela de carregamento -->
@@ -72,6 +72,7 @@
       <a href="#sobre">Quem sou</a>
       <a href="#historia">História</a>
       <a href="#procedimentos">Procedimentos</a>
+      <a href="#depoimentos" data-depo-link hidden>Depoimentos</a>
       <a href="#planos">Planos</a>
     </nav>
     <a class="btn btn-small" href="#contato" data-cursor="Agendar">Agendar</a>
@@ -200,6 +201,17 @@
       <ul class="proc-list" id="procList"></ul>
     </section>
 
+    <!-- ============ DEPOIMENTOS ============ -->
+    <section class="depo" id="depoimentos" data-theme="dark" hidden>
+      <div class="depo-head">
+        <p class="eyebrow">Depoimentos</p>
+        <h2 class="title">Quem já passou<br /><em>por aqui</em></h2>
+        <span class="script-deco" aria-hidden="true">carinho</span>
+        <p class="depo-intro">Mensagens que recebi das minhas pacientes pelo WhatsApp.</p>
+      </div>
+      <div class="depo-list" id="depoList"></div>
+    </section>
+
     <!-- ============ PLANOS ============ -->
     <section class="planos" id="planos" data-theme="dark">
       <div class="planos-head">
@@ -272,6 +284,6 @@
   </footer>
 
   <script defer src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script defer src="script.js?v=17"></script>
+  <script defer src="script.js?v=18"></script>
 </body>
 </html>

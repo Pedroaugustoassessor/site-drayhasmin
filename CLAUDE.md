@@ -12,7 +12,10 @@ Quem pede as mudanças é leigo em tecnologia: responda em português, de forma 
     celular ficam no bloco "AJUSTES PARA CELULAR" (no fim do arquivo há várias
     camadas de ajustes; as regras mais abaixo sobrescrevem as de cima).
   - `script.js` — interações. A lista `PROCEDIMENTOS`, no topo, alimenta os pontos
-    na foto, a faixa animada e a lista de procedimentos de uma vez só.
+    na foto, a faixa animada e a lista de procedimentos de uma vez só. A lista
+    `DEPOIMENTOS`, logo abaixo, alimenta a seção de depoimentos (`{ nome, texto }`);
+    vazia, a seção e o link "Depoimentos" do menu ficam escondidos. Só colocar
+    depoimentos reais que ela mandar, nunca inventar.
   - `assets/` — fotos (`yhasmin.webp` é a foto principal; `foto-0xx.jpg` são do
     ensaio da fotógrafa Lorena de Paula Gonçalves), ícones e imagem de prévia.
 - `netlify.toml` — diz ao Netlify para publicar só a pasta `site/`.
@@ -26,12 +29,15 @@ Quem pede as mudanças é leigo em tecnologia: responda em português, de forma 
    dourado suave e a assinatura "YM" se desenhando em repetição sobre a foto.
 3. Faixa animada com os procedimentos.
 4. Assinatura que se escreve conforme a rolagem ("Com carinho,").
-5. Quem sou eu (retrato + frase que acende palavra por palavra + números).
+5. Quem sou eu (retrato + frase que acende palavra por palavra; os números foram
+   tirados a pedido dela).
 6. Galeria de fotos com parallax e frase.
 7. Minha história (linha do tempo de 4 capítulos).
 8. Procedimentos (lista que abre ao clicar).
-9. Planos (3 cartões).
-10. Contato (WhatsApp, Instagram, endereço, horários) e rodapé.
+9. Depoimentos (mensagens de pacientes pelo WhatsApp, em balões; no celular viram
+   um carrossel de arrastar). Escondida enquanto `DEPOIMENTOS` estiver vazia.
+10. Planos (3 cartões).
+11. Contato (WhatsApp, Instagram, endereço, horários) e rodapé.
 
 ## Decisões já tomadas (não desfazer sem pedirem)
 
