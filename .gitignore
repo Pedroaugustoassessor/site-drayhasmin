@@ -1,0 +1,5 @@
+# arquivos pessoais e do sistema que não vão para o GitHub
+*.pdf
+.DS_Store
+.claude/settings.local.json
+publicar/

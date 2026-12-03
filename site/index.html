@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dra. Yhasmin Moreira · Biomédica Esteta</title>
+  <meta name="description" content="Dra. Yhasmin Moreira, biomédica esteta. Procedimentos faciais e corporais, planos de cuidado e a história por trás da clínica." />
+  <meta name="theme-color" content="#0e0b0a" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- ícones -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="canonical" href="https://drayhasminmoreira.com.br/" />
+
+  <!-- prévia ao compartilhar o link (WhatsApp, Instagram, Facebook) -->
+  <meta property="og:url" content="https://drayhasminmoreira.com.br/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Dra. Yhasmin Moreira" />
+  <meta property="og:title" content="Dra. Yhasmin Moreira · Biomédica Esteta" />
+  <meta property="og:description" content="Estética com ciência e delicadeza. Conheça os procedimentos, os planos e agende sua avaliação." />
+  <meta property="og:image" content="https://drayhasminmoreira.com.br/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Retrato da Dra. Yhasmin Moreira" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- informações para o Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Dra. Yhasmin Moreira · Biomédica Esteta",
+    "description": "Clínica de estética da biomédica esteta Yhasmin Moreira: procedimentos faciais e corporais, planos de cuidado e avaliação individual.",
+    "image": "https://drayhasminmoreira.com.br/assets/og-image.jpg",
+    "url": "https://drayhasminmoreira.com.br/",
+    "founder": { "@type": "Person", "name": "Yhasmin Moreira", "jobTitle": "Biomédica Esteta" }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Manrope:wght@400;500;600;700&family=Herr+Von+Muellerhoff&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/yhasmin.webp" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css?v=18" />
+</head>
+<body class="theme-dark">
+  <!-- tela de carregamento -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <svg class="loader-sig" viewBox="30 180 1630 600" role="img" aria-label="Assinatura de Yhasmin Moreira">
+      <path pathLength="1" style="--d:0s;--t:.95s" d="M 422 345 C 520 290, 640 230, 695 250 C 720 265, 690 320, 650 365 C 620 400, 595 430, 625 440 C 665 452, 760 380, 850 290 C 880 260, 905 225, 915 210 C 925 190, 905 195, 895 220 C 840 330, 700 520, 512 758" />
+      <path pathLength="1" style="--d:.95s;--t:.7s" d="M 805 548 C 880 450, 1000 350, 1108 305 C 1060 360, 990 420, 960 470 C 930 520, 925 580, 965 605 C 1010 625, 1110 595, 1138 525 C 1145 505, 1135 485, 1120 478" />
+      <path pathLength="1" style="--d:1.65s;--t:1.1s" d="M 790 462 C 600 452, 400 455, 200 520 C 80 560, 40 600, 70 625 C 110 650, 300 625, 520 560 C 650 520, 760 470, 900 455 C 1100 440, 1350 410, 1550 415 C 1610 418, 1640 428, 1632 440" />
+    </svg>
+    <span class="loader-count" id="loaderCount">0</span>
+    <span class="loader-text">Carregando Yhasmin</span>
+  </div>
+
+  <!-- linhas topográficas no fundo -->
+  <canvas class="topo" id="topo" aria-hidden="true"></canvas>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#topo" class="nav-mark" aria-label="Início">YM</a>
+    <nav class="nav-links" aria-label="Seções">
+      <a href="#sobre">Quem sou</a>
+      <a href="#historia">História</a>
+      <a href="#procedimentos">Procedimentos</a>
+      <a href="#planos">Planos</a>
+    </nav>
+    <a class="btn btn-small" href="#contato" data-cursor="Agendar">Agendar</a>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="topo" data-theme="dark">
+      <h1 class="hero-name" aria-label="Dra. Yhasmin Moreira">
+        <span class="hero-dra">Dra.</span>
+        <span class="hero-first">Yhasmin</span>
+        <span class="hero-last">Moreira</span>
+      </h1>
+
+      <div class="hero-stage">
+        <figure class="hero-photo" id="heroPhoto">
+          <img class="photo-base" src="assets/yhasmin.webp" fetchpriority="high" decoding="async" alt="Yhasmin Moreira sentada no estúdio, vestindo preto" width="853" height="1280" />
+          <canvas class="photo-brush" id="brush" aria-hidden="true"></canvas>
+          <div class="hotspots" id="hotspots"></div>
+        </figure>
+
+        <svg class="signature-hero rubrica" id="heroSign" viewBox="30 180 1630 600" aria-hidden="true">
+          <g class="sig-strokes">
+            <path class="sig-path" d="M 422 345 C 520 290, 640 230, 695 250 C 720 265, 690 320, 650 365 C 620 400, 595 430, 625 440 C 665 452, 760 380, 850 290 C 880 260, 905 225, 915 210 C 925 190, 905 195, 895 220 C 840 330, 700 520, 512 758" />
+            <path class="sig-path" d="M 805 548 C 880 450, 1000 350, 1108 305 C 1060 360, 990 420, 960 470 C 930 520, 925 580, 965 605 C 1010 625, 1110 595, 1138 525 C 1145 505, 1135 485, 1120 478" />
+            <path class="sig-path" d="M 790 462 C 600 452, 400 455, 200 520 C 80 560, 40 600, 70 625 C 110 650, 300 625, 520 560 C 650 520, 760 470, 900 455 C 1100 440, 1350 410, 1550 415 C 1610 418, 1640 428, 1632 440" />
+          </g>
+          <circle class="sign-pen" id="heroPen" r="7" cx="-100" cy="0" />
+        </svg>
+      </div>
+
+      <div class="hero-sheet" id="heroSheet" aria-live="polite"></div>
+
+      <div class="hero-meta">
+        <p class="hero-role">Biomédica Esteta</p>
+        <p class="hero-hint"><span class="hint-dot"></span><span class="hint-desktop">Pinte a foto com o mouse</span><span class="hint-touch">Toque na foto</span></p>
+      </div>
+
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee"></div>
+    </div>
+
+    <!-- ============ ASSINATURA QUE SE ESCREVE AO ROLAR ============ -->
+    <section class="sign-scroll" id="assinar" data-theme="dark" aria-label="Assinatura de Yhasmin Moreira">
+      <div class="sign-sticky">
+        <p class="eyebrow sign-eyebrow">Com carinho,</p>
+        <svg class="sign-svg" id="signSvg" viewBox="-60 0 1020 300" aria-hidden="true">
+          <defs>
+            <clipPath id="signClip"><polygon id="signClipPoly" points="-300,-200 -300,-200 -300,500 -300,500" /></clipPath>
+          </defs>
+          <text class="sign-ghost" x="50%" y="64%" text-anchor="middle">Yhasmin Moreira</text>
+          <text class="sign-ink" id="signInk" x="50%" y="64%" text-anchor="middle" clip-path="url(#signClip)">Yhasmin Moreira</text>
+          <circle class="sign-pen" id="signPen" r="7" cx="-100" cy="0" />
+        </svg>
+        <p class="sign-caption" id="signCaption">Dra. Yhasmin Moreira · Biomédica Esteta</p>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="sobre" id="sobre" data-theme="dark">
+      <div class="sobre-grid">
+      <figure class="sobre-foto"><img src="assets/foto-043.jpg" alt="Retrato da Dra. Yhasmin Moreira" loading="lazy" /><figcaption>Dra. Yhasmin Moreira</figcaption></figure>
+      <div>
+      <p class="eyebrow">Quem sou eu</p>
+      <p class="statement" id="statement">
+        Sou Yhasmin, biomédica esteta. Acredito que beleza não é mudar quem você é, é revelar a melhor versão do que já existe, com ciência, delicadeza e um olhar que respeita cada traço seu.
+      </p>
+      </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><span class="stat-num" data-count="5">0</span><span class="stat-plus">+</span><p>anos de estética</p></div>
+        <div class="stat"><span class="stat-num" data-count="2000">0</span><span class="stat-plus">+</span><p>atendimentos realizados</p></div>
+        <div class="stat"><span class="stat-num" data-count="10">0</span><span class="stat-plus">+</span><p>procedimentos na clínica</p></div>
+      </div>
+    </section>
+
+    <!-- ============ MOMENTOS (fotos espalhadas com parallax) ============ -->
+    <section class="momentos" id="momentos" data-theme="dark" aria-label="Momentos">
+      <figure class="moment m1" data-speed="-0.18"><figcaption>O sorriso</figcaption><div class="moment-img"><img src="assets/foto-037.jpg" alt="Yhasmin sorrindo, de blusa rosa" loading="lazy" /></div></figure>
+      <figure class="moment m2" data-speed="0.12"><figcaption>Elegância</figcaption><div class="moment-img"><img src="assets/foto-051.jpg" alt="Yhasmin de terninho bege, sentada" loading="lazy" /></div></figure>
+      <figure class="moment m3" data-speed="-0.08"><figcaption>Delicadeza</figcaption><div class="moment-img"><img src="assets/foto-019.jpg" alt="Yhasmin com as mãos no queixo" loading="lazy" /></div></figure>
+      <figure class="moment m4" data-speed="0.22"><figcaption>Reflexo</figcaption><div class="moment-img"><img src="assets/foto-069.jpg" alt="Yhasmin refletida no espelho" loading="lazy" /></div></figure>
+      <figure class="moment m5" data-speed="-0.25"><figcaption>Ensaio · 2026</figcaption><div class="moment-img"><img src="assets/foto-015.jpg" alt="Yhasmin de conjunto claro, sentada" loading="lazy" /></div></figure>
+      <blockquote class="moment-quote">
+        <p>Cuidar da pele é cuidar da <em>história</em> que ela conta.</p>
+        <svg class="signature signature-tiny" viewBox="-60 0 1020 260" aria-hidden="true"><text x="50%" y="62%" text-anchor="middle">Yhasmin</text></svg>
+      </blockquote>
+    </section>
+
+    <!-- ============ HISTÓRIA ============ -->
+    <section class="historia" id="historia" data-theme="light">
+      <div class="historia-head">
+        <p class="eyebrow">Minha história</p>
+        <h2 class="title">Cada capítulo<br /><em>me trouxe até aqui</em></h2>
+      </div>
+      <ol class="timeline">
+        <li class="chapter">
+          <span class="chapter-year">2017</span>
+          <h3>O começo</h3>
+          <p>Entrei na Biomedicina movida pela curiosidade sobre o corpo humano e descobri na estética uma forma de unir ciência e cuidado.</p>
+        </li>
+        <li class="chapter">
+          <span class="chapter-year">2021</span>
+          <h3>Habilitação em estética</h3>
+          <p>Me especializei em estética avançada e comecei a atender, sempre com protocolos individualizados e baseados em evidência.</p>
+        </li>
+        <li class="chapter">
+          <span class="chapter-year">2023</span>
+          <h3>A clínica</h3>
+          <p>Realizei o sonho do meu próprio espaço: um lugar acolhedor, pensado para que cada paciente se sinta em casa.</p>
+        </li>
+        <li class="chapter">
+          <span class="chapter-year">Hoje</span>
+          <h3>O que me move</h3>
+          <p>Sigo estudando e me atualizando, porque cada rosto e cada corpo pedem um olhar único, e você merece o melhor.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PROCEDIMENTOS ============ -->
+    <section class="procs" id="procedimentos" data-theme="light">
+      <div class="procs-head">
+        <p class="eyebrow">Procedimentos</p>
+        <h2 class="title">Do olhar<br /><em>aos pés</em></h2>
+        <span class="script-deco" aria-hidden="true">cuidado</span>
+        <p class="procs-intro">Toque em um procedimento para saber mais. Cada protocolo começa com uma avaliação individual.</p>
+      </div>
+      <ul class="proc-list" id="procList"></ul>
+    </section>
+
+    <!-- ============ PLANOS ============ -->
+    <section class="planos" id="planos" data-theme="dark">
+      <div class="planos-head">
+        <p class="eyebrow">Planos da clínica</p>
+        <h2 class="title">Cuidado que<br /><em>vira rotina</em></h2>
+        <span class="script-deco" aria-hidden="true">planos</span>
+      </div>
+      <div class="plan-grid">
+        <article class="plan">
+          <p class="plan-tag">Essencial</p>
+          <p class="plan-price"><span>R$</span>189<small>/mês</small></p>
+          <ul>
+            <li>1 limpeza de pele por mês</li>
+            <li>Design de sobrancelhas</li>
+            <li>Avaliação de pele trimestral</li>
+            <li>10% off em procedimentos avulsos</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contato">Quero este</a>
+        </article>
+        <article class="plan plan-featured">
+          <p class="plan-badge">Mais escolhido</p>
+          <p class="plan-tag">Glow</p>
+          <p class="plan-price"><span>R$</span>349<small>/mês</small></p>
+          <ul>
+            <li>Tudo do Essencial</li>
+            <li>Peeling ou microagulhamento mensal</li>
+            <li>1 drenagem linfática por mês</li>
+            <li>15% off em procedimentos avulsos</li>
+          </ul>
+          <a class="btn" href="#contato">Quero este</a>
+        </article>
+        <article class="plan">
+          <p class="plan-tag">Assinatura</p>
+          <p class="plan-price"><span>R$</span>590<small>/mês</small></p>
+          <ul>
+            <li>Tudo do Glow</li>
+            <li>Protocolo facial + corporal personalizado</li>
+            <li>2 massagens modeladoras por mês</li>
+            <li>Prioridade na agenda</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contato">Quero este</a>
+        </article>
+      </div>
+      <p class="planos-note">Valores e itens podem ser ajustados após a avaliação.</p>
+    </section>
+
+    <!-- ============ CONTATO / ASSINATURA ============ -->
+    <section class="contato" id="contato" data-theme="dark">
+      <p class="eyebrow">Vamos conversar?</p>
+      <h2 class="contato-title">Sua melhor <em>versão</em><br />começa <em>aqui.</em>
+        <svg class="signature signature-mini" viewBox="-60 0 1020 260" aria-hidden="true"><text x="50%" y="62%" text-anchor="middle">Yhasmin</text></svg>
+      </h2>
+      <a class="btn btn-big" href="https://wa.me/5500000000000?text=Ol%C3%A1%20Yhasmin!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" data-cursor="WhatsApp">Agendar pelo WhatsApp</a>
+
+      <svg class="signature signature-footer" id="signatureFooter" viewBox="-60 0 1020 260" aria-label="Assinatura de Yhasmin Moreira" role="img">
+        <text x="50%" y="62%" text-anchor="middle">Yhasmin Moreira</text>
+      </svg>
+
+      <div class="contato-grid">
+        <div><p class="small-label">Instagram</p><a href="https://instagram.com/" target="_blank" rel="noopener">@yhasminmoreira</a></div>
+        <div><p class="small-label">Endereço</p><p>Rua Exemplo, 123, Sala 4<br />Sua cidade</p></div>
+        <div><p class="small-label">Horário</p><p>Seg a sex · 9h às 19h<br />Sáb · 9h às 13h</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Dra. Yhasmin Moreira · Biomédica Esteta</p>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </footer>
+
+  <script defer src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script defer src="script.js?v=16"></script>
+</body>
+</html>
