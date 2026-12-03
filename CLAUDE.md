@@ -1,4 +1,4 @@
-# Site da Dra. Yhasmin Moreira · Biomédica Esteta
+# Site da Dra. Yhasmin Moreira · Estética Avançada
 
 Site de uma página da clínica de estética da Dra. Yhasmin Moreira. Está no ar em
 **https://drayhasminmoreira.com.br** (hospedado no Netlify, domínio no registro.br).
