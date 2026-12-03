@@ -49,10 +49,10 @@ Quem pede as mudanças é leigo em tecnologia: responda em português, de forma 
 
 - WhatsApp (34) 99135-9911, endereço (Praça Vovó Neném, 359 – Sala 704, Patos de Minas – MG).
 - Os 7 procedimentos, os planos Light / Pro / Black e a história em 4 capítulos.
+- Instagram @drayhasminmoreira e horário: segunda a sexta, 09:00 às 19:00.
 
 ## Ainda com texto de exemplo (trocar quando ela mandar os dados)
 
-- Instagram (@ e link) e horários de atendimento.
 - Número do CRBM e crédito da fotógrafa, se ela quiser.
 
 ## Como publicar uma mudança
