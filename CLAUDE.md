@@ -47,7 +47,7 @@ Quem pede as mudanças é leigo em tecnologia: responda em português, de forma 
 
 ## Ainda com texto de exemplo (trocar quando ela mandar os dados)
 
-- WhatsApp (`wa.me/5500000000000` no botão de agendar), Instagram, endereço, horários.
+- Instagram, endereço, horários.
 - História (anos e textos), números (anos, atendimentos, procedimentos).
 - Planos (preços e itens) e detalhes dos procedimentos.
 - Número do CRBM e crédito da fotógrafa, se ela quiser.
