@@ -65,6 +65,11 @@ const DEPOIMENTOS = [
     procedimento: "Terapia capilar",
     texto: "Atendimento impecável desde a avaliação! A análise do couro cabeludo foi super detalhada e saí de lá com um plano personalizado e muita confiança no tratamento.",
   },
+  {
+    nome: "Arthur",
+    procedimento: "Terapia capilar",
+    texto: "Realizei o protocolo de microagulhamento para queda capilar. O atendimento foi atencioso desde a avaliação, protocolo conduzido com técnica e rigor, orientações claras antes e depois das sessões, principalmente quanto aos aspectos do tratamento, as expectativas de resultado. Recomendo 100%",
+  },
 ];
 
 /* ========================================================= */
