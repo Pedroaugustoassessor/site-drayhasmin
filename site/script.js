@@ -70,6 +70,11 @@ const DEPOIMENTOS = [
     procedimento: "Terapia capilar",
     texto: "Realizei o protocolo de microagulhamento para queda capilar. O atendimento foi atencioso desde a avaliação, protocolo conduzido com técnica e rigor, orientações claras antes e depois das sessões, principalmente quanto aos aspectos do tratamento, as expectativas de resultado. Recomendo 100%",
   },
+  {
+    nome: "Millena",
+    procedimento: "Protocolo facial",
+    texto: "Oiii, estou passando só elogiar seu trabalho, estou muito satisfeita! A primeira sessão já foi uma experiência muito positiva. Admiro seu profissionalismo, cuidado e atenção em cada detalhe. É muito bom encontrar uma profissional que transmite tanta confiança e faz tudo com tanto carinho. Ansiosa pelas próximas etapas e pelos resultados! ❤️",
+  },
 ];
 
 /* ========================================================= */
