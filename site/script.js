@@ -51,9 +51,15 @@ const PROCEDIMENTOS = [
 /* =========================================================
    DEPOIMENTOS — edite aqui!
    texto = a mensagem da paciente · nome = como ela quer aparecer
+   procedimento = o que ela fez (opcional)
    Enquanto a lista estiver vazia, a seção fica escondida no site.
    ========================================================= */
 const DEPOIMENTOS = [
+  {
+    nome: "Cristine",
+    procedimento: "Limpeza de pele",
+    texto: "Muito obrigada Dra Yhasmin, amei meu procedimento ansiosa para a próxima etapa!",
+  },
 ];
 
 /* ========================================================= */
@@ -364,9 +370,11 @@ $$("[data-count]").forEach((el) => counterObs.observe(el));
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   DEPOIMENTOS.forEach((d) => {
     const nome = String(d.nome || "").trim();
+    const proc = String(d.procedimento || "").trim();
     const card = document.createElement("figure");
     card.className = "depo-card";
     card.innerHTML = `
+      ${proc ? `<p class="depo-proc">${esc(proc)}</p>` : ""}
       <blockquote>${esc(d.texto).replace(/\n/g, "<br />")}</blockquote>
       <figcaption>
         <span class="depo-avatar" aria-hidden="true">${esc(nome.charAt(0).toUpperCase())}</span>
