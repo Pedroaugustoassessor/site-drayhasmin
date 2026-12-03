@@ -34,8 +34,9 @@ Quem pede as mudanças é leigo em tecnologia: responda em português, de forma 
 6. Galeria de fotos com parallax e frase.
 7. Minha história (linha do tempo de 4 capítulos).
 8. Procedimentos (lista que abre ao clicar).
-9. Depoimentos (mensagens de pacientes pelo WhatsApp, em balões; no celular viram
-   um carrossel de arrastar). Escondida enquanto `DEPOIMENTOS` estiver vazia.
+9. Depoimentos (mensagens de pacientes pelo WhatsApp, em balões numa faixa contínua
+   que desliza sozinha; para com o mouse em cima ou ao tocar). Escolha dela, no lugar
+   de carrossel. Escondida enquanto `DEPOIMENTOS` estiver vazia.
 10. Planos (3 cartões).
 11. Contato (WhatsApp, Instagram, endereço, horários) e rodapé.
 

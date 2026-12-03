@@ -378,24 +378,56 @@ $$("[data-count]").forEach((el) => counterObs.observe(el));
   $("#depoimentos").hidden = false;
   $$("[data-depo-link]").forEach((a) => (a.hidden = false));
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  DEPOIMENTOS.forEach((d) => {
+  const cardHTML = DEPOIMENTOS.map((d) => {
     const nome = String(d.nome || "").trim();
     const proc = String(d.procedimento || "").trim();
-    const card = document.createElement("figure");
-    card.className = "depo-card";
-    card.innerHTML = `
+    return `<figure class="depo-card">
       ${proc ? `<p class="depo-proc">${esc(proc)}</p>` : ""}
       <blockquote>${esc(d.texto).replace(/\n/g, "<br />")}</blockquote>
       <figcaption>
         <span class="depo-avatar" aria-hidden="true">${esc(nome.charAt(0).toUpperCase())}</span>
         <span><strong>${esc(nome)}</strong><small>pelo WhatsApp <span class="depo-check" aria-hidden="true">✓✓</span></small></span>
-      </figcaption>`;
-    list.appendChild(card);
+      </figcaption>
+    </figure>`;
+  }).join("");
+
+  /* faixa contínua: repete os cartões até cobrir a tela e duplica tudo,
+     para a animação (translateX -50%) emendar sem pular */
+  const track = document.createElement("div");
+  track.className = "depo-track";
+  list.appendChild(track);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function build() {
+    track.innerHTML = `<div class="depo-group">${cardHTML}</div>`;
+    if (reduce) return;
+    const group = track.firstElementChild;
+    const one = group.scrollWidth || 1;
+    const reps = Math.max(1, Math.ceil(list.clientWidth / one));
+    group.innerHTML = cardHTML.repeat(reps);
+    const copy = group.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    track.appendChild(copy);
+    /* velocidade constante (~38 px por segundo), não importa quantos depoimentos */
+    track.style.setProperty("--depo-dur", `${Math.round(group.scrollWidth / 38)}s`);
+    track.classList.add("is-moving");
+  }
+  build();
+  let lastW = innerWidth, t;
+  addEventListener("resize", () => {
+    if (innerWidth === lastW) return;
+    lastW = innerWidth;
+    clearTimeout(t);
+    t = setTimeout(build, 250);
   });
+
+  /* para quando a pessoa encosta o dedo para ler; volta ao soltar */
+  list.addEventListener("touchstart", () => list.classList.add("is-paused"), { passive: true });
+  list.addEventListener("touchend", () => setTimeout(() => list.classList.remove("is-paused"), 1800));
 })();
 
 /* ---------- revelar ao rolar ---------- */
-$$(".title, .chapter, .plan, .contato-title, .contato-grid > div, .procs-intro, .stat, .depo-card").forEach((el) => el.classList.add("reveal"));
+$$(".title, .chapter, .plan, .contato-title, .contato-grid > div, .procs-intro, .stat, .depo-list").forEach((el) => el.classList.add("reveal"));
 const revealObs = new IntersectionObserver((entries) => {
   entries.forEach((en) => {
     if (en.isIntersecting) { en.target.classList.add("in"); revealObs.unobserve(en.target); }

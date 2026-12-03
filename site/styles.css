@@ -1024,10 +1024,28 @@ body.theme-light .nav-links a:hover { color: var(--accent-ink); }
 .depo-head { position: relative; isolation: isolate; margin-bottom: clamp(48px, 7vw, 88px); }
 .depo-head .script-deco { left: 30%; top: -4%; opacity: 0.35; }
 .depo-intro { margin-top: 28px; max-width: 34ch; color: var(--muted); }
-.depo-list { columns: 3 300px; column-gap: 20px; }
+/* faixa contínua que desliza sozinha (o script repete e duplica os cartões) */
+.depo-list {
+  --depo-gap: 20px;
+  margin: 0 calc(var(--gutter) * -1);
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.depo-track { display: flex; width: max-content; padding: 6px 0; }
+.depo-track.is-moving { animation: depo-slide var(--depo-dur, 60s) linear infinite; }
+.depo-list:hover .depo-track,
+.depo-list.is-paused .depo-track { animation-play-state: paused; }
+@keyframes depo-slide { to { transform: translateX(-50%); } }
+.depo-group { display: flex; align-items: flex-start; gap: var(--depo-gap); padding-right: var(--depo-gap); }
+.depo-group:first-child { padding-left: var(--gutter); }
+.depo-track.is-moving .depo-group:first-child { padding-left: 0; }
 .depo-card {
-  break-inside: avoid;
-  margin: 0 0 20px;
+  flex: 0 0 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0;
   padding: 30px 28px 24px;
   background: var(--bg-2);
   border: 1px solid var(--line);
@@ -1047,6 +1065,7 @@ body.theme-light .nav-links a:hover { color: var(--accent-ink); }
   color: var(--accent);
 }
 .depo-card blockquote {
+  flex: 1;
   margin: 0;
   font-family: var(--serif);
   font-size: 19px;
@@ -1062,7 +1081,7 @@ body.theme-light .nav-links a:hover { color: var(--accent-ink); }
   color: var(--accent);
   font-style: italic;
 }
-.depo-card figcaption { display: flex; align-items: center; gap: 14px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
+.depo-card figcaption { align-self: stretch; display: flex; align-items: center; gap: 14px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
 .depo-avatar {
   flex: none;
   width: 42px;
@@ -1079,19 +1098,13 @@ body.theme-light .nav-links a:hover { color: var(--accent-ink); }
 .depo-card small { display: block; font-size: 12px; color: var(--muted); letter-spacing: 0.04em; }
 .depo-check { color: var(--accent); letter-spacing: -0.2em; margin-left: 4px; }
 @media (max-width: 700px) {
-  .depo-list {
-    columns: auto;
-    display: flex;
-    gap: 14px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    margin: 0 calc(var(--gutter) * -1);
-    padding: 0 var(--gutter) 8px;
-    scrollbar-width: none;
-  }
-  .depo-list::-webkit-scrollbar { display: none; }
-  .depo-card { flex: 0 0 84%; margin: 0; scroll-snap-align: center; align-self: flex-start; }
+  .depo-list { --depo-gap: 14px; }
+  .depo-card { flex-basis: min(78vw, 310px); padding: 26px 22px 20px; }
   .depo-card blockquote { font-size: 17px; }
+}
+/* quem pediu menos movimento no aparelho: faixa parada, arrastável */
+@media (prefers-reduced-motion: reduce) {
+  .depo-list { overflow-x: auto; scrollbar-width: none; }
 }
 
 /* =========================================================
