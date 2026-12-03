@@ -60,6 +60,11 @@ const DEPOIMENTOS = [
     procedimento: "Limpeza de pele",
     texto: "Muito obrigada Dra Yhasmin, amei meu procedimento ansiosa para a próxima etapa!",
   },
+  {
+    nome: "Solange",
+    procedimento: "Terapia capilar",
+    texto: "Atendimento impecável desde a avaliação! A análise do couro cabeludo foi super detalhada e saí de lá com um plano personalizado e muita confiança no tratamento.",
+  },
 ];
 
 /* ========================================================= */
