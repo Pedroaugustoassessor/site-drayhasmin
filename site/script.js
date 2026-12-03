@@ -5,51 +5,27 @@
    ========================================================= */
 const PROCEDIMENTOS = [
   {
-    parte: "Testa", nome: "Toxina botulínica", area: "Rosto",
-    x: 39, y: 30, side: "right",
-    desc: "Suaviza linhas de expressão da testa, glabela e pés de galinha, mantendo a naturalidade dos seus movimentos.",
-    duracao: "30 min", resultado: "7 a 15 dias",
-  },
-  {
-    parte: "Sobrancelhas", nome: "Design de sobrancelhas", area: "Olhar",
-    x: 36.2, y: 33.6, side: "left",
-    desc: "Desenho personalizado respeitando a proporção do seu rosto. Pode incluir henna ou brow lamination.",
-    duracao: "45 min", resultado: "Imediato",
-  },
-  {
-    parte: "Pele do rosto", nome: "Limpeza de pele profunda", area: "Rosto",
+    parte: "Pele do rosto", nome: "Limpeza de pele", area: "Rosto",
     x: 33.4, y: 37.4, side: "left",
     desc: "Higienização, esfoliação, extração e máscara calmante. A base de qualquer pele saudável e luminosa.",
     duracao: "1h30", resultado: "Imediato",
   },
   {
-    parte: "Textura & poros", nome: "Microagulhamento", area: "Rosto",
+    parte: "Manchas & viço", nome: "Peeling químico", area: "Rosto",
+    x: 39, y: 30, side: "right",
+    desc: "Renovação da pele com ácidos selecionados para o seu tipo de pele. Uniformiza o tom, suaviza manchas e devolve luminosidade.",
+    duracao: "1h", resultado: "A partir de 7 dias",
+  },
+  {
+    parte: "Textura & poros", nome: "Microagulhamento facial", area: "Rosto",
     x: 43.6, y: 36.8, side: "right",
     desc: "Estimula a produção natural de colágeno, melhora cicatrizes de acne, manchas, poros dilatados e textura.",
     duracao: "1h", resultado: "A partir de 30 dias",
   },
   {
-    parte: "Lábios", nome: "Preenchimento labial", area: "Boca",
-    x: 39.4, y: 38.9, side: "right",
-    desc: "Com ácido hialurônico, devolve volume, contorno e hidratação aos lábios, sempre de forma harmônica.",
-    duracao: "1h", resultado: "Imediato",
-  },
-  {
-    parte: "Pescoço & colo", nome: "Bioestimulador de colágeno", area: "Pescoço",
-    x: 39.5, y: 45, side: "left",
-    desc: "Melhora firmeza e flacidez, devolvendo sustentação à pele do pescoço, colo e rosto.",
-    duracao: "45 min", resultado: "60 a 90 dias",
-  },
-  {
-    parte: "Cabelo", nome: "Intradermoterapia capilar", area: "Couro cabeludo",
+    parte: "Cabelo", nome: "Microagulhamento capilar", area: "Couro cabeludo",
     x: 48.5, y: 52, side: "right",
-    desc: "Aplicação de ativos diretamente no couro cabeludo para fortalecer os fios e reduzir a queda.",
-    duracao: "40 min", resultado: "Após 3 sessões",
-  },
-  {
-    parte: "Cintura & abdômen", nome: "Massagem modeladora", area: "Corpo",
-    x: 42, y: 63, side: "left",
-    desc: "Manobras firmes e ritmadas que ajudam a modelar a silhueta e a melhorar o aspecto da celulite.",
+    desc: "Estimula o couro cabeludo e potencializa a ação de ativos para fortalecer os fios e favorecer o crescimento.",
     duracao: "1h", resultado: "Progressivo",
   },
   {
@@ -59,10 +35,16 @@ const PROCEDIMENTOS = [
     duracao: "1h", resultado: "Imediato",
   },
   {
-    parte: "Mãos", nome: "Skinbooster nas mãos", area: "Mãos",
-    x: 55.5, y: 78, side: "right",
-    desc: "Hidratação profunda que devolve viço e suaviza as linhas das mãos, que também revelam a idade.",
-    duracao: "30 min", resultado: "15 a 30 dias",
+    parte: "Sobrancelhas", nome: "Design de sobrancelhas", area: "Olhar",
+    x: 36.2, y: 33.6, side: "left",
+    desc: "Desenho personalizado respeitando a proporção do seu rosto. Pode incluir henna ou brow lamination.",
+    duracao: "45 min", resultado: "Imediato",
+  },
+  {
+    parte: "Lábios", nome: "Skinbooster labial", area: "Boca",
+    x: 39.4, y: 38.9, side: "right",
+    desc: "Hidratação profunda com ácido hialurônico que devolve viço, maciez e suavidade aos lábios, sem alterar o volume.",
+    duracao: "45 min", resultado: "Imediato",
   },
 ];
 
