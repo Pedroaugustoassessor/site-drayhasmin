@@ -45,11 +45,14 @@ Quem pede as mudanças é leigo em tecnologia: responda em português, de forma 
   e opaco, letra cursiva muito "de fonte" na assinatura principal.
 - Cores: fundo quase preto `#0e0b0a`, nude/champanhe `#d9b28c`, creme `#f4ece4`.
 
+## Já atualizado com dados reais
+
+- WhatsApp (34) 99135-9911, endereço (Praça Vovó Neném, 359 – Sala 704, Patos de Minas – MG).
+- Os 7 procedimentos, os planos Light / Pro / Black e a história em 4 capítulos.
+
 ## Ainda com texto de exemplo (trocar quando ela mandar os dados)
 
-- Instagram, endereço, horários.
-- História (anos e textos), números (anos, atendimentos, procedimentos).
-- Planos (preços e itens) e detalhes dos procedimentos.
+- Instagram (@ e link) e horários de atendimento.
 - Número do CRBM e crédito da fotógrafa, se ela quiser.
 
 ## Como publicar uma mudança
@@ -58,5 +61,9 @@ Quem pede as mudanças é leigo em tecnologia: responda em português, de forma 
 2. Ao mudar `styles.css` ou `script.js`, aumentar o número de versão no `index.html`
    (`styles.css?v=…` e `script.js?v=…`), para os celulares não usarem a versão antiga.
 3. Conferir no navegador (computador e celular, ~390px de largura).
-4. Fazer commit e push no GitHub. Se o Netlify estiver ligado ao repositório, o site
-   atualiza sozinho em ~1 minuto.
+4. Fazer commit e push no GitHub (`main`). O Netlify está ligado ao repositório e o
+   site atualiza sozinho em ~1 minuto.
+
+O repositório é **público** de propósito: no plano grátis do Netlify, repositório
+privado só aceita um colaborador, e duas contas editam este projeto. Por isso, nunca
+coloque senhas, tokens ou documentos pessoais no repositório.
