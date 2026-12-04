@@ -413,8 +413,8 @@ $$("[data-count]").forEach((el) => counterObs.observe(el));
     const copy = group.cloneNode(true);
     copy.setAttribute("aria-hidden", "true");
     track.appendChild(copy);
-    /* velocidade constante (~38 px por segundo), não importa quantos depoimentos */
-    track.style.setProperty("--depo-dur", `${Math.round(group.scrollWidth / 38)}s`);
+    /* velocidade constante (~50 px por segundo), não importa quantos depoimentos */
+    track.style.setProperty("--depo-dur", `${Math.round(group.scrollWidth / 50)}s`);
     track.classList.add("is-moving");
   }
   build();
@@ -427,8 +427,11 @@ $$("[data-count]").forEach((el) => counterObs.observe(el));
   });
 
   /* para quando a pessoa encosta o dedo para ler; volta ao soltar */
-  list.addEventListener("touchstart", () => list.classList.add("is-paused"), { passive: true });
-  list.addEventListener("touchend", () => setTimeout(() => list.classList.remove("is-paused"), 1800));
+  let resume;
+  const play = () => { clearTimeout(resume); resume = setTimeout(() => list.classList.remove("is-paused"), 1500); };
+  list.addEventListener("touchstart", () => { list.classList.add("is-paused"); play(); }, { passive: true });
+  list.addEventListener("touchend", play, { passive: true });
+  list.addEventListener("touchcancel", play, { passive: true });
 })();
 
 /* ---------- revelar ao rolar ---------- */

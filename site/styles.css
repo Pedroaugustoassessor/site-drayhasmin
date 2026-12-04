@@ -1044,11 +1044,14 @@ body.theme-light .nav-links a:hover { color: var(--accent-ink); }
 }
 .depo-list::before { left: 0; background: linear-gradient(90deg, var(--bg), rgba(14, 11, 10, 0)); }
 .depo-list::after { right: 0; background: linear-gradient(270deg, var(--bg), rgba(14, 11, 10, 0)); }
-.depo-track { display: flex; width: max-content; padding: 6px 0; -webkit-transform: translate3d(0, 0, 0); transform: translate3d(0, 0, 0); will-change: transform; }
+.depo-track { display: flex; width: max-content; padding: 6px 0; }
 .depo-track.is-moving { animation: depo-slide var(--depo-dur, 60s) linear infinite; }
-.depo-list:hover .depo-track,
+/* parar com o mouse só no computador: no celular o "hover" gruda depois de um toque e a faixa travava */
+@media (hover: hover) and (pointer: fine) {
+  .depo-list:hover .depo-track { animation-play-state: paused; }
+}
 .depo-list.is-paused .depo-track { animation-play-state: paused; }
-@keyframes depo-slide { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
+@keyframes depo-slide { to { transform: translateX(-50%); } }
 .depo-group { display: flex; align-items: flex-start; gap: var(--depo-gap); padding-right: var(--depo-gap); }
 .depo-group:first-child { padding-left: var(--gutter); }
 .depo-track.is-moving .depo-group:first-child { padding-left: 0; }
