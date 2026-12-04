@@ -426,12 +426,22 @@ $$("[data-count]").forEach((el) => counterObs.observe(el));
     t = setTimeout(build, 250);
   });
 
-  /* para quando a pessoa encosta o dedo para ler; volta ao soltar */
-  let resume;
-  const play = () => { clearTimeout(resume); resume = setTimeout(() => list.classList.remove("is-paused"), 1500); };
-  list.addEventListener("touchstart", () => { list.classList.add("is-paused"); play(); }, { passive: true });
-  list.addEventListener("touchend", play, { passive: true });
-  list.addEventListener("touchcancel", play, { passive: true });
+  /* só para enquanto a pessoa aperta um depoimento (dedo ou clique); volta ao soltar */
+  let resume, safety;
+  const play = () => {
+    if (!list.classList.contains("is-paused")) return;
+    clearTimeout(resume);
+    resume = setTimeout(() => list.classList.remove("is-paused"), 1200);
+  };
+  list.addEventListener("pointerdown", (e) => {
+    if (!e.target.closest(".depo-card")) return;
+    clearTimeout(resume);
+    list.classList.add("is-paused");
+    /* garantia: nunca fica parada para sempre se o aparelho perder o "soltar" */
+    clearTimeout(safety);
+    safety = setTimeout(play, 10000);
+  });
+  ["pointerup", "pointercancel"].forEach((ev) => addEventListener(ev, play));
 })();
 
 /* ---------- revelar ao rolar ---------- */
