@@ -71,6 +71,14 @@ Quem pede as mudanças é leigo em tecnologia: responda em português, de forma 
 4. Fazer commit e push no GitHub (`main`). O Netlify está ligado ao repositório e o
    site atualiza sozinho em ~1 minuto.
 
+**Economize publicações:** no plano grátis do Netlify, cada push no `main` gasta
+créditos, e a cota do mês acabou em dezembro de 2026 depois de vários pushes seguidos.
+Junte vários ajustes e faça **um push só** no fim de cada rodada de alterações, e só
+depois de conferir tudo no navegador local. Se as publicações estiverem pausadas
+("Production deploys are paused" no Netlify), os pushes ficam como "skipped" e não
+sobem sozinhos quando a cota renovar: depois da renovação, é preciso publicar de novo
+(um push novo ou "Retry deploy" no Netlify).
+
 O repositório é **público** de propósito: no plano grátis do Netlify, repositório
 privado só aceita um colaborador, e duas contas editam este projeto. Por isso, nunca
 coloque senhas, tokens ou documentos pessoais no repositório.
